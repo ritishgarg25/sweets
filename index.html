@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Sweet Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🍬 Garg Sweets</h1>
+    <p>Fresh homemade sweets | Online orders available</p>
+  </header>
+
+  <main class="container">
+    <h2>Our Sweets</h2>
+    <!-- Only this grid div, no extra cards inside -->
+    <div class="grid" id="sweets-grid"></div>
+  </main>
+
+  <footer>
+    <p>📞 Call / WhatsApp: 8985200004</p>
+  </footer>
+
+  <script>
+    // Data for sweets
+    const sweets = [
+      { name: 'Ladoo', price: 400 },
+      { name: 'Kaju Katli', price: 900 },
+      { name: 'Rasgulla', price: 350 }
+    ];
+
+    function order(item) {
+      const phone = '917717427571'; // country code + number
+      const msg = 'Hello, I want to order ' + item;
+      const url = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(msg);
+      window.open(url, '_blank');
+    }
+
+    function renderSweets() {
+      const grid = document.getElementById('sweets-grid');
+      grid.innerHTML = '';
+
+      sweets.forEach(function (sweet) {
+        const card = document.createElement('div');
+        card.className = 'card';
+
+        card.innerHTML =
+          '<h3>' + sweet.name + '</h3>' +
+          '<p class="price">₹' + sweet.price + ' / kg</p>' +
+          '<button onclick="order(\'' + sweet.name + '\')">Order Now</button>';
+
+        grid.appendChild(card);
+      });
+    }
+
+    renderSweets();
+  </script>
+
+</body>
+</html>

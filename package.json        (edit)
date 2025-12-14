@@ -1,0 +1,14 @@
+{
+  "name": "sweet-shop",
+  "version": "1.0.0",
+  "description": "A sweet shop application",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "mocha": "^9.0.0",
+    "chai": "^4.0.0"
+  }
+}

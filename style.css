@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff8f0;
+}
+
+/* Header */
+header {
+  background: #b71c1c;
+  color: white;
+  padding: 16px;
+  text-align: center;
+}
+
+/* Main container */
+.container {
+  padding: 20px;
+}
+
+/* Section title */
+.container h2 {
+  margin-bottom: 16px;
+}
+
+/* Product grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+/* Product card */
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 8px;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* Button */
+button {
+  background: #b71c1c;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #a01515;
+}
+
+/* Footer */
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
